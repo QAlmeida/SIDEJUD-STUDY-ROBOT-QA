@@ -1,0 +1,12 @@
+robotframework
+robotframework-browser
+robotframework-requests
+robotframework-faker
+robotframework-databaselibrary
+robotframework-pabot
+python-dotenv
+robotframework-autoitlibrary
+robotframework-difflibrary
+robotframework-mongodblibrary
+robotframework-SikuliLibrary
+robotframework-sshlibrary
